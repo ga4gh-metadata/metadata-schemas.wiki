@@ -1,3 +1,5 @@
-### GA4GH Medatada Schema Wiki
+## GA4GH Medatada Schema Wiki
 
-## [[Topical Discussions Archive]]
+The GA4GH Metadata Schema Wiki is the place to go for documentation beyond the one provided within schema or website, e.g. reflecting discussions and decision processes leading to the current state outside of Github issues or external to the project itself.
+
+### [[Topical Discussions Archive]]
