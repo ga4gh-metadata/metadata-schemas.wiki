@@ -1,6 +1,6 @@
 ### [External Identifiers](https://docs.google.com/document/d/1duSG1M1vyUwxxIWxIUzLFWHT5OitUu_s-k3QdtEJ8U0/edit)
 
-### [Geodata Objects](https://docs.google.com/document/d/1uePLlLMl0FzxZxDrsF9IxsC2nYvZ84029fzUD1ULNWI/edit#heading=h.soz1uq613e4y)
+### [Geodata Objects](https://docs.google.com/document/d/1PBIlNtxJAXe2K1wwTlPMNO4N0e03uejl8Da14RtEjJg/edit#heading=h.hdz4uvvtu3un)
 
 
 ### [OntologyTerm](https://docs.google.com/document/d/1Ub25bygkFKUL2vpvs6TD3X7LeyjJlHKiDfMtu-jpHic/edit)
