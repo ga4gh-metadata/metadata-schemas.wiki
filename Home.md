@@ -1,1 +1,3 @@
-Welcome to the metadata-schemas wiki!
+### GA4GH Medatada Schema Wiki
+
+## [[Topical Discussions Archive]]
